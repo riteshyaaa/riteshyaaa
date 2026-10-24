@@ -1,12 +1,12 @@
 [![MasterHead](https://media1.giphy.com/headers/GitHub/w8ZJLtJbmuph.gif)](https://jainsparsh5.io)
-<h1 align="center">Hi 👋, I'm Ritesh Yadav</h1>
+<h1 align="center">Hii, I'm  Ritesh Yadav — turning curiosity into code and ideas into reality. </h1>
 
 <!-- <img src="https://raw.githubusercontent.com/AkashRajpurohit/AkashRajpurohit/master/assets/github-snake-dark.svg" /> -->
 <!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=riteshyaaa&label=Profile%20views&color=0e75b6&style=flat" alt="riteshyaaa" /> </p>
 
  -->
 
-- 💬 Ask me about **Full Stack Web Development 👻, Problem solver 🦄**
+- 💬 Ask me about **Full-Stack Development, AI/ML, and Problem Solving🦄**
 
 - 📫 How to reach me : **riteshyaaa@gmail.com**
 
